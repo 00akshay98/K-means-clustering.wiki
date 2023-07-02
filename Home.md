@@ -15,4 +15,4 @@ Customer segmentation is crucial for businesses to understand their customers' b
 
 Feel free to explore, modify, and contribute to this repository to enhance customer segmentation capabilities and drive data-driven decision-making in your organization.
 
-Visit the repository for more details and to access the code: [GitHub Repository Link]
+Visit the repository for more details and to access the code: [https://github.com/00akshay98/K-means-clustering]
